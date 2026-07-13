@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply bg-slate-950 text-slate-100 min-h-screen;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-slate-900 border border-slate-800 rounded-2xl p-6;
+  }
+  .btn-primary {
+    @apply bg-brand-600 hover:bg-brand-500 disabled:opacity-40 disabled:cursor-not-allowed
+           text-white font-semibold px-5 py-2 rounded-xl transition-colors text-sm;
+  }
+  .btn-secondary {
+    @apply bg-slate-800 hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed
+           text-slate-100 font-semibold px-5 py-2 rounded-xl transition-colors text-sm;
+  }
+  .badge-green {
+    @apply inline-flex items-center gap-1.5 bg-emerald-900/50 text-emerald-400
+           border border-emerald-800 text-xs font-medium px-2.5 py-1 rounded-full;
+  }
+  .badge-yellow {
+    @apply inline-flex items-center gap-1.5 bg-yellow-900/50 text-yellow-400
+           border border-yellow-800 text-xs font-medium px-2.5 py-1 rounded-full;
+  }
+  .badge-slate {
+    @apply inline-flex items-center gap-1.5 bg-slate-800 text-slate-400
+           border border-slate-700 text-xs font-medium px-2.5 py-1 rounded-full;
+  }
+  .tab-active {
+    @apply border-b-2 border-brand-500 text-brand-400 font-semibold;
+  }
+  .tab-inactive {
+    @apply border-b-2 border-transparent text-slate-400 hover:text-slate-200 font-medium;
+  }
+}
